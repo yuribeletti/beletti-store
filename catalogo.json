@@ -207,7 +207,8 @@
       "categoria": "Ferramentas",
       "resumo": "Publicar apps no Github e Android Developer",
       "descricao": "Envia APK, novidades, ícone, descrição e prints para a Beletti Store, com conferência de versão e assinatura. Também registra os apps no Android Developer Console. Sem anúncios e sem coleta de dados. As novidades você cola depois, no campo Novidades da tela de publicar.",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-publicador.png"
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-publicador.png",
+      "oculto": true
     }
   ]
 }
