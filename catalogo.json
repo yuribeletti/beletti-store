@@ -190,6 +190,15 @@
       "resumo": "Mensagens SMS",
       "descricao": "# Mensagens 1.1\n\nApp de SMS da família Beletti: simples, bonito e sem propaganda. Recebe, envia e organiza os SMS do celular.\n\n## Novidades da 1.1\n- **Novo ícone** no padrão azul Beletti, com versão dinâmica que segue o tema do celular\n- **Painel de pastas** no topo: Entrada, Não lidas, Arquivo, Spam e Lixeira, cada uma com a quantidade de mensagens\n- **Spam automático:** mensagens suspeitas (empréstimo, prêmios, links estranhos) vão direto para o Spam, sem notificação, com aviso na tela principal\n- **Bloquear remetente:** as próximas mensagens dele vão direto para o Spam\n- **Arraste para os lados:** esquerda apaga (vai para a Lixeira), direita arquiva\n- **Mensagens agrupadas por remetente**, mesmo com o número escrito de jeitos diferentes\n- **Lixeira** com opção de restaurar\n- **Limpeza automática** do spam antigo e da Lixeira (escolha o prazo nos Ajustes)\n- Opção de confirmar antes de apagar ou arquivar\n\n## Recursos\n- Conversas em balões, no estilo do iPhone\n- Copiar códigos de verificação com um toque (na lista, na conversa e na notificação)\n- Responder e marcar como lida direto pela notificação\n- Escolha do chip na hora de enviar (dual SIM)\n- Busca em todas as mensagens\n- Fixar conversas no topo\n- Backup e restauração pelo Beletti Store\n\n## Privacidade\nO app **não usa internet**: não tem a permissão de acesso à rede, então nenhuma mensagem, contato ou dado sai do celular. Tudo o que é do usuário fica com o usuário.\n\n## Instalação\n1. Baixe o arquivo **Mensagens-1.1.apk** abaixo e instale\n2. Abra o app e toque em **\"Definir como padrão\"**. O Android só deixa um app receber e enviar SMS se ele for o app de SMS padrão.\n\nSe você já tem a 1.0, ela é atualizada sem perder nada.\n\n**Aviso do Play Protect:** por ser um app de SMS instalado fora da Play Store, o Android pode mostrar um alerta. Toque em **\"Mais detalhes\" → \"Instalar mesmo assim\"**.\n\n**Requisitos:** Android 11 ou superior\n**Pacote:** `br.com.belettitech.mensagens` · versionCode 2\n\nDesenvolvido por Yuri Beletti e Claude (Anthropic).",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-mensagens-1.png"
+    },
+    {
+      "nome": "AudioSuite",
+      "pacote": "com.beletti.audiosuite",
+      "tag": "audiosuite-1-",
+      "categoria": "Ferramentas",
+      "resumo": "Audio sem complicação",
+      "descricao": "🔊 Beletti AudioSuite — monta o esquema de ligação entre receivers, amplificadores, rádios e módulos e as caixas de som: melhor impedância, aproveitamento de potência, alertas e bitola de cabos. Home cinema, som residencial e automotivo. Gratuito, offline e sem coleta de dados.",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-audiosuite-1.png"
     }
   ]
 }
