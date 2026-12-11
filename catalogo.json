@@ -108,7 +108,7 @@
       "categoria": "Documentos",
       "resumo": "Digitalize documentos em PDF com texto",
       "descricao": "Scanner de documentos: detecta a folha, captura automática, filtros, reconhecimento de texto, PDF de várias páginas, modo RG/CNH, assinatura e QR code. Funciona sem internet.",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-scanner.png"
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-scanner-v1.2.png"
     },
     {
       "nome": "Telefone",
