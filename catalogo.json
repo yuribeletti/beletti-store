@@ -227,6 +227,15 @@
       "resumo": "Player de música local",
       "descricao": "Música 1.1\n\nNovidades\n\n• Ícone novo no padrão visual Beletti: vinil com botão play e selo B, em fundo degradê violeta → índigo → ciano.\n• Ícone adaptativo, com suporte a ícones temáticos (monocromáticos) do Android 13+.\n\nSobre o app\n\n• Player de música leve, gratuito, sem propaganda e sem rastreamento.\n• Toca as músicas do celular (Músicas, Álbuns, Artistas) e busca músicas no YouTube (aba Online).\n• Tema Vinil: disco girando na tela \"Tocando agora\", gestos para trocar de faixa e fechar o player.\n• Toca em segundo plano, com controles na notificação e na tela de bloqueio.\n\nInstalação\nBaixe o Beletti-Musica-1.1.apk e instale por cima da versão anterior (mesma assinatura).\n\nPacote: com.beletti.musica · versionCode 2 · Android 8.0+\n\nDesenvolvido por Yuri Beletti em parceria com o Claude (Anthropic). A aba Online usa o NewPipe Extractor (GPLv3).",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-musica.png"
+    },
+    {
+      "nome": "Mapas",
+      "pacote": "com.beletti.mapas",
+      "tag": "mapas-",
+      "categoria": "Utilitários",
+      "resumo": "Mapas, navegação e trilhas",
+      "descricao": "Mapas é o GPS da família Beletti: moderno, leve e feito para respeitar sua privacidade.\n\n🗺️ Mapa vetorial moderno\n\n• Estilos claro com prédios 3D, minimalista, escuro e topográfico\n• Modo automático que escurece o mapa à noite\n• Áreas já vistas ficam guardadas no celular\n\n🔎 Busca rápida\n\n• Sugestões enquanto você digita\n• Atalhos: posto, mercado, restaurante, farmácia, lanche, hospital, hotel e estacionamento\n• Favoritos e destinos recentes\n\n🚗 Navegação com voz\n\n• Rotas para carro, bicicleta ou a pé\n• Instruções faladas em português\n• Visão 3D que gira com o carro e zoom automático pela velocidade\n• Recálculo rápido quando você sai da rota\n• Opções para evitar estradas de terra, pedágios e rodovias\n• Alerta de velocidade configurável\n\n📱 Android Auto\n\n• Ainda em desenvolvimento,  Mapas na multimídia do carro, com mapa, setas das curvas, voz, favoritos e busca\n\n🚴 Trilhas e altimetria\n\n• Grava o percurso mesmo com a tela apagada\n• Velocímetro, distância, tempo, média e velocidade máxima\n• Subida e descida acumuladas e gráfico de altimetria\n• Usa o barômetro do celular quando ele existe\n• Pausa automática e aviso de voz a cada km\n• Exporta em GPX (compatível com Strava e Wikiloc)\n\n⚙️ Personalizável\n\n• Ícone da sua posição: seta, carro, moto, bike ou pessoa\n• Estilo do mapa, antecedência dos avisos, visão 3D e mais\n\n🔒 Privacidade de verdade\nSem propaganda e sem cadastro. Favoritos, trilhas e configurações ficam só no seu celular. Para buscar e traçar rotas, só vão o texto buscado e os pontos da rota, sem nada que identifique você.\n\nMapas © OpenFreeMap, OpenMapTiles e colaboradores do OpenStreetMap.\nDesenvolvido por Yuri Beletti em parceria com o Claude (Anthropic).\n\nVersão: 1.3, de 13/12/2026. Requer Android 8.0 ou superior (64 bits).",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-mapas.png"
     }
   ]
 }
