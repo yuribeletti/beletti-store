@@ -244,6 +244,14 @@
       "categoria": "Ferramentas",
       "resumo": "Configurações",
       "descricao": "Substitui o app de configurações do celular"
+    },
+    {
+      "nome": "Beletti-Email",
+      "pacote": "com.beletti.email",
+      "tag": "email-",
+      "categoria": "Comunicação",
+      "resumo": "E-mail de forma descomplicada",
+      "descricao": "Gerencie seus e-mails de forma descomplicada e sem anúncios ou rastreadores."
     }
   ]
 }
