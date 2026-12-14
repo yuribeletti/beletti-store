@@ -252,6 +252,14 @@
       "categoria": "Comunicação",
       "resumo": "E-mail de forma descomplicada",
       "descricao": "Gerencie seus e-mails de forma descomplicada e sem anúncios ou rastreadores."
+    },
+    {
+      "nome": "Camera",
+      "pacote": "com.beletti.camera",
+      "tag": "camera-",
+      "categoria": "Fotografia",
+      "resumo": "Câmera",
+      "descricao": "Câmera estilo IOS"
     }
   ]
 }
