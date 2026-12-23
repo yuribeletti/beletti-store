@@ -259,6 +259,14 @@
       "categoria": "Utilitários",
       "resumo": "Grava Tela e Voz",
       "descricao": "Gravador de tela e voz para celular"
+    },
+    {
+      "nome": "Mapas",
+      "pacote": "br.com.belettitech.mapas",
+      "tag": "mapas-",
+      "categoria": "Utilitários",
+      "resumo": "Mapas",
+      "descricao": "GPS, Trilhas tudo em um app"
     }
   ]
 }
