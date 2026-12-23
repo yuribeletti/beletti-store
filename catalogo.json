@@ -244,6 +244,14 @@
       "categoria": "Fotografia",
       "resumo": "Câmera",
       "descricao": "Câmera estilo IOS"
+    },
+    {
+      "nome": "Ajustes",
+      "pacote": "br.com.belettitech.configuracoes",
+      "tag": "ajustes-",
+      "categoria": "Ferramentas",
+      "resumo": "Configurações",
+      "descricao": "Substitui o app de configurações original do celular"
     }
   ]
 }
