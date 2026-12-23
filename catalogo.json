@@ -252,6 +252,14 @@
       "categoria": "Ferramentas",
       "resumo": "Configurações",
       "descricao": "Substitui o app de configurações original do celular"
+    },
+    {
+      "nome": "Beletti Deck",
+      "pacote": "com.beletti.deck",
+      "tag": "deck-",
+      "categoria": "Multimídia",
+      "resumo": "Deck do PC no celular",
+      "descricao": "Conecta no PC e utiliza atalhos, espelha tela, funções para comandar o PC."
     }
   ]
 }
