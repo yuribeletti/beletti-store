@@ -251,6 +251,14 @@
       "categoria": "Multimídia",
       "resumo": "Deck do PC no celular",
       "descricao": "Conecta no PC e utiliza atalhos, espelha tela, funções para comandar o PC."
+    },
+    {
+      "nome": "Gravador",
+      "pacote": "br.com.belettitech.gravador",
+      "tag": "gravador-",
+      "categoria": "Utilitários",
+      "resumo": "Grava Tela e Voz",
+      "descricao": "Gravador de tela e voz para celular"
     }
   ]
 }
