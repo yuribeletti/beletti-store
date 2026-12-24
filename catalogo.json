@@ -234,7 +234,8 @@
       "tag": "camera-",
       "categoria": "Fotografia",
       "resumo": "Câmera",
-      "descricao": "Câmera estilo IOS"
+      "descricao": "Câmera estilo IOS",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-camera.png"
     },
     {
       "nome": "Ajustes",
@@ -242,7 +243,8 @@
       "tag": "ajustes-",
       "categoria": "Ferramentas",
       "resumo": "Configurações",
-      "descricao": "Substitui o app de configurações original do celular"
+      "descricao": "Substitui o app de configurações original do celular",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-ajustes.png"
     },
     {
       "nome": "Beletti Deck",
@@ -250,7 +252,8 @@
       "tag": "deck-",
       "categoria": "Multimídia",
       "resumo": "Deck do PC no celular",
-      "descricao": "Conecta no PC e utiliza atalhos, espelha tela, funções para comandar o PC."
+      "descricao": "Conecta no PC e utiliza atalhos, espelha tela, funções para comandar o PC.",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-deck.png"
     },
     {
       "nome": "Gravador",
@@ -258,7 +261,8 @@
       "tag": "gravador-",
       "categoria": "Utilitários",
       "resumo": "Grava Tela e Voz",
-      "descricao": "Gravador de tela e voz para celular"
+      "descricao": "Gravador de tela e voz para celular",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-gravador-2.png"
     },
     {
       "nome": "Mapas",
@@ -266,7 +270,8 @@
       "tag": "mapas-",
       "categoria": "Utilitários",
       "resumo": "Mapas",
-      "descricao": "GPS, Trilhas tudo em um app"
+      "descricao": "GPS, Trilhas tudo em um app",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-mapas.png"
     }
   ]
 }
