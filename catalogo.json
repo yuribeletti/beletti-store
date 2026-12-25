@@ -81,7 +81,14 @@
       "categoria": "Personalização",
       "resumo": "Tela inicial leve, fluida e no estilo do iPhone",
       "descricao": "Launcher simples e bonito, inspirado no iPhone: ícones arredondados, pastas, widgets (inclusive em pilha), bolinhas de notificação, atalhos dos apps ao segurar o ícone e ícones normais, escuros ou tingidos. Organize a tela com vários ícones de uma vez, crie pastas automáticas e troque de página com o segundo dedo. Oculte ou tranque apps com a digital. A tela Beletti Hoje traz a previsão do tempo, atalhos, agenda, apps mais usados e notícias. Sem coleta de dados: tudo fica no seu celular.",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-homesuite-v1.14.png"
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-homesuite-v1.14.png",
+      "prints": [
+        "prints/homesuite-2-1.jpg",
+        "prints/homesuite-2-2.jpg",
+        "prints/homesuite-2-3.jpg",
+        "prints/homesuite-2-4.jpg",
+        "prints/homesuite-2-5.jpg"
+      ]
     },
     {
       "nome": "Beletti NetworkSuite",
