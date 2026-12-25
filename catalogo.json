@@ -75,12 +75,12 @@
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-filessuite-v2.1.png"
     },
     {
-      "nome": "Beletti HomeSuite",
+      "nome": "Launcher Beletti",
       "pacote": "br.com.beletti.homesuite",
       "tag": "homesuite-",
       "categoria": "Personalização",
-      "resumo": "Tela inicial nos estilos macOS, Windows e Linux",
-      "descricao": "Launcher com cinco estilos num só app: macOS, Windows 11, Windows XP, Ubuntu e Linux Mint, com dock, widgets, central de notificações e controles rápidos.",
+      "resumo": "Tela inicial leve, fluida e no estilo do iPhone",
+      "descricao": "Launcher simples e bonito, inspirado no iPhone: ícones arredondados, pastas, widgets (inclusive em pilha), bolinhas de notificação, atalhos dos apps ao segurar o ícone e ícones normais, escuros ou tingidos. Organize a tela com vários ícones de uma vez, crie pastas automáticas e troque de página com o segundo dedo. Oculte ou tranque apps com a digital. A tela Beletti Hoje traz a previsão do tempo, atalhos, agenda, apps mais usados e notícias. Sem coleta de dados: tudo fica no seu celular.",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-homesuite-v1.14.png"
     },
     {
