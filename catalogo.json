@@ -3,15 +3,6 @@
   "mensagem": "",
   "apps": [
     {
-      "nome": "Beletti Store",
-      "pacote": "br.com.belettitech.store",
-      "tag": "store-",
-      "categoria": "Ferramentas",
-      "resumo": "A loja dos apps Beletti",
-      "descricao": "Instala e atualiza todos os apps Beletti direto das releases do GitHub. Gratuita, sem anúncios e sem coleta de dados.",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-store-v1.3.5.png"
-    },
-    {
       "nome": "Beletti TechSuite",
       "pacote": "br.com.belettitech.suite",
       "tag": "techsuite-",
