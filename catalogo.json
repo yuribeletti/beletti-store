@@ -234,7 +234,14 @@
       "categoria": "Comunicação",
       "resumo": "E-mail de forma descomplicada",
       "descricao": "Gerencie seus e-mails de forma descomplicada e sem anúncios ou rastreadores.",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-email-v2.0.png"
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-email-v2.0.png",
+      "prints": [
+        "prints/email-1.jpg",
+        "prints/email-2.jpg",
+        "prints/email-3.jpg",
+        "prints/email-4.jpg",
+        "prints/email-5.jpg"
+      ]
     },
     {
       "nome": "Camera",
