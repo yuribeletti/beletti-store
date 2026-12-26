@@ -284,6 +284,16 @@
       "resumo": "Mapas",
       "descricao": "GPS, Trilhas tudo em um app",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-mapas.png"
+    },
+    {
+      "nome": "Beletti Apps",
+      "pacote": "br.com.belettitech.store",
+      "tag": "apps-",
+      "categoria": "Ferramentas",
+      "resumo": "Loja de apps da família Beletti",
+      "descricao": "Apps sem propaganda\nApps sem coleta de dados\nApps com funções de apps pagos, só que gratuito.",
+      "plataforma": "android",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-apps.png"
     }
   ]
 }
