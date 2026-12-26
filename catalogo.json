@@ -224,7 +224,15 @@
       "categoria": "Multimídia",
       "resumo": "Player de música local",
       "descricao": "Música — o player da família Beletti.\n\nOuça as músicas do seu celular e encontre novas no YouTube, tudo num app leve, bonito e sem propaganda.\n\n• Biblioteca organizada: Músicas, Álbuns e Artistas, com busca rápida\n• Aba Online: busque e toque músicas do YouTube, sem login\n• Tema Vinil: disco girando na tela \"Tocando agora\", com braço de agulha animado\n• Gestos: deslize o disco para trocar de faixa e arraste para baixo para fechar\n• Toca em segundo plano, com controles na notificação e na tela de bloqueio\n• Pausa sozinho ao desconectar o fone\n• Modo claro e escuro automáticos\n• Gratuito, sem anúncios e sem rastreamento: seus dados ficam só no seu celular\n\nDesenvolvido por Yuri Beletti em parceria com o Claude (Anthropic).",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-musica.png"
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-musica.png",
+      "prints": [
+        "prints/musica-6.jpg",
+        "prints/musica-7.jpg",
+        "prints/musica-8.jpg",
+        "prints/musica-9.jpg",
+        "prints/musica-10.jpg",
+        "prints/musica-11.jpg"
+      ]
     },
     {
       "nome": "Beletti-Email",
