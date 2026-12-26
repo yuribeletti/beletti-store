@@ -277,7 +277,13 @@
       "categoria": "Utilitários",
       "resumo": "Grava Tela e Voz",
       "descricao": "Gravador de tela e voz para celular",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-gravador-2.png"
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-gravador-2.png",
+      "prints": [
+        "prints/gravador-1.jpg",
+        "prints/gravador-2.jpg",
+        "prints/gravador-3.jpg",
+        "prints/gravador-4.jpg"
+      ]
     },
     {
       "nome": "Mapas",
