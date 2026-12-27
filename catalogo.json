@@ -16,9 +16,16 @@
       "pacote": "br.com.belettitech.babysuite",
       "tag": "babysuite-",
       "categoria": "Família",
-      "resumo": "Sono, mamadas, fraldas e vacinas do bebê",
-      "descricao": "Acompanhe o bebê: sono com previsão de soneca, mamadas, fraldas, temperatura, remédios, vacinas do calendário oficial e ruído branco. Sincroniza entre os celulares da casa pelo Wi-Fi, sem internet.",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-babysuite-v1.13.2.png"
+      "resumo": "Sono, mamadas, fraldas, ordenha e saúde do bebê",
+      "descricao": "O BabySuite acompanha o dia a dia do bebê num visual pastel, leve e fácil de ler, com tema claro e escuro.\n\n• Tela Hoje com caixinhas grandes: dormindo ou acordado, última mamada, sono do dia, xixi, cocô, dias sem cocô, mamadas, mamadeira e ordenha\n• Registro com 1 toque: dormiu/acordou, xixi, cocô e mamadeira, com Desfazer\n• Sono com previsão da próxima soneca\n• Mamadas: Peito E / Peito D com lado sugerido e meta de leite pela idade\n• Ordenha por lado, com soma diária\n• Tummy time com meta automática pela idade\n• Remédios com alarme, vacinas do calendário do SUS, temperatura e crescimento\n• Introdução alimentar, mesversário com foto, consultas e resumo da semana\n• Ruído branco e histórias ilustradas com leitura em voz alta\n• Sincroniza os celulares da família pelo Wi-Fi ou pelo seu repositório privado do GitHub (criptografado)\n\nSem anúncios, sem cadastro e sem servidor: tudo o que você registra fica com a sua família.\n\nDesenvolvido por Yuri Beletti em parceria com o Claude (Anthropic).",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-babysuite-v1.13.2.png",
+      "prints": [
+        "prints/babysuite-9.jpg",
+        "prints/babysuite-10.jpg",
+        "prints/babysuite-6.jpg",
+        "prints/babysuite-7.jpg",
+        "prints/babysuite-8.jpg"
+      ]
     },
     {
       "nome": "Beletti Tube",
