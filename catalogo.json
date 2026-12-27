@@ -304,6 +304,16 @@
       "descricao": "Apps sem propaganda\nApps sem coleta de dados\nApps com funções de apps pagos, só que gratuito.",
       "plataforma": "android",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-apps.png"
+    },
+    {
+      "nome": "Guardiões do Céu",
+      "pacote": "br.com.belettitech.guardioes",
+      "tag": "guardioesdoceu-",
+      "categoria": "Jogos",
+      "resumo": "Aventura em ilhas flutuantes, com fases infinitas",
+      "descricao": "Explore ilhas flutuantes, derrote monstros e junte moedas numa aventura sem fim.\n\n• 4 heróis em versão masculina e feminina: Guardião, Mago, Arqueiro e Ninja, cada um com seu ataque e poder especial\n• Fases infinitas em 5 mundos, com dia, noite, chuva, neve e neblina\n• Orcs que arremessam machado e um chefe a cada 10 fases\n• Loja de trajes, armas e efeitos, só com as moedas do jogo\n• 3 níveis de dificuldade\n• Música estilo videogame antigo, diferente em cada fase\n• Compatível com o backup da Beletti Apps\n\nSem propaganda, sem internet e sem coleta de dados.",
+      "plataforma": "android",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-guardioesdoceu.png"
     }
   ]
 }
