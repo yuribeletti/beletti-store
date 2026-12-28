@@ -251,7 +251,8 @@
       "categoria": "Fotografia",
       "resumo": "Câmera",
       "descricao": "Câmera estilo IOS",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-camera.png"
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-camera.png",
+      "oculto": true
     },
     {
       "nome": "Ajustes",
