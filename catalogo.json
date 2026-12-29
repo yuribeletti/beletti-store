@@ -316,6 +316,16 @@
       "plataforma": "android",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-guardioesdoceu.png",
       "capa": "prints/capa-guardioesdoceu.jpg"
+    },
+    {
+      "nome": "Beletti Repair",
+      "pacote": "com.beletti.repairsuite",
+      "tag": "repair-",
+      "categoria": "Estudos",
+      "resumo": "Reparo em placas eletrônicas de maneira descomplicada",
+      "descricao": "Apostila, componentes em 3D e diagnóstico guiado para aprender a consertar placas eletrônicas: placa-mãe de PC, placa de vídeo, notebook, Raspberry Pi e eletrônicos em geral.",
+      "plataforma": "android",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-repair.png"
     }
   ]
 }
