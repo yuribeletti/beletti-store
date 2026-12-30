@@ -325,7 +325,16 @@
       "resumo": "Reparo em placas eletrônicas de maneira descomplicada",
       "descricao": "Apostila, componentes em 3D e diagnóstico guiado para aprender a consertar placas eletrônicas: placa-mãe de PC, placa de vídeo, notebook, Raspberry Pi e eletrônicos em geral.",
       "plataforma": "android",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-repair.png"
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-repair.png",
+      "prints": [
+        "prints/repair-1.jpg",
+        "prints/repair-2.jpg",
+        "prints/repair-3.jpg",
+        "prints/repair-4.jpg",
+        "prints/repair-5.jpg",
+        "prints/repair-6.jpg",
+        "prints/repair-7.jpg"
+      ]
     }
   ]
 }
