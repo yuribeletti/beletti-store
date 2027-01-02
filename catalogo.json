@@ -376,6 +376,20 @@
       ],
       "plataforma": "windows",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-paineldeck-2.png"
+    },
+    {
+      "nome": "BelettiDraw",
+      "pacote": "br.com.belettitech.draw",
+      "tag": "draw-",
+      "categoria": "Ferramentas",
+      "resumo": "Editor vetorial estilo CorelDRAW: CNC, plotter e impressão",
+      "descricao": "Editor vetorial gratuito no estilo do CorelDRAW, feito para comunicação visual: impressão em grande formato, recorte na CNC e plotter de recorte.\n\n• Abre arquivos do CorelDRAW (.cdr, inclusive das versões mais novas), Illustrator (.ai), PDF, SVG e imagens\n• Exporta PDF para impressão (lona e adesivo, até 3,20 m ou mais), DXF em milímetros para a CNC, EPS para a plotter, SVG e PNG\n• Interface e atalhos iguais aos do Corel (C, E, L, R, T, B, P, Ctrl+G, Ctrl+Q…)\n• Moldar: soldar, aparar, interseção, simplificar, frente menos verso e verso menos frente\n• Ferramenta Forma com nós e linhas clicáveis, faca, borracha, contorno (offset), PowerClip e converter contorno em objeto\n• Rastreio de logotipos (vetorizar imagem), marcas de registro, cotas, passo e repetição\n• Encaixar em objetos, guias dinâmicas e guias da régua\n• Vários arquivos abertos em abas; unidades em mm, cm, m, polegadas, pontos ou pixels\n• Baixa fontes gratuitas do Google Fonts quando o arquivo usa uma fonte que não está no computador\n\nWindows e Linux. Não precisa instalar: é só extrair o zip e abrir (veja o LEIA-ME.txt).\nNão coleta nem envia nenhum dado: seus arquivos ficam só no seu computador.\n\nCriado por Yuri Beletti em parceria com Claude (Anthropic).",
+      "plataformas": [
+        "windows",
+        "linux"
+      ],
+      "plataforma": "windows",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-draw.png"
     }
   ]
 }
