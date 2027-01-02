@@ -349,7 +349,8 @@
         "mac"
       ],
       "plataforma": "windows",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-otimizarpc.png"
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-otimizarpc.png",
+      "prints": ["prints/otimizarpc-linux-1.jpg", "prints/otimizarpc-linux-2.jpg", "prints/otimizarpc-linux-3.jpg", "prints/otimizarpc-linux-4.jpg", "prints/otimizarpc-linux-5.jpg", "prints/otimizarpc-linux-6.jpg", "prints/otimizarpc-linux-7.jpg", "prints/otimizarpc-linux-8.jpg"]
     },
     {
       "nome": "Beletti Download Manager",
