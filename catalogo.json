@@ -362,6 +362,7 @@
         "windows"
       ],
       "plataforma": "windows",
+      "prints": ["prints/downloadmanager-1.jpg", "prints/downloadmanager-2.jpg", "prints/downloadmanager-3.jpg", "prints/downloadmanager-4.jpg"],
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-downloadmanager.png"
     },
     {
