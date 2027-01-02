@@ -375,7 +375,17 @@
         "windows"
       ],
       "plataforma": "windows",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-paineldeck-2.png"
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-paineldeck-2.png",
+      "prints": [
+        "prints/paineldeck-1.jpg",
+        "prints/paineldeck-2.jpg",
+        "prints/paineldeck-3.jpg",
+        "prints/paineldeck-4.jpg",
+        "prints/paineldeck-5.jpg",
+        "prints/paineldeck-6.jpg",
+        "prints/paineldeck-7.jpg",
+        "prints/paineldeck-8.jpg"
+      ]
     },
     {
       "nome": "BelettiDraw",
