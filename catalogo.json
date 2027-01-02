@@ -350,6 +350,19 @@
       ],
       "plataforma": "windows",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-otimizarpc.png"
+    },
+    {
+      "nome": "Beletti Download Manager",
+      "pacote": "br.com.belettitech.downloadmanager",
+      "tag": "downloadmanager-",
+      "categoria": "Utilitários",
+      "resumo": "Baixe arquivos mais rápido, com pausa e retomada",
+      "descricao": "Gerenciador de downloads gratuito para Windows, sem propaganda e sem coleta de dados.\n\n• Baixa cada arquivo com até 16 conexões ao mesmo tempo\n• Pausa e retoma, mesmo depois de fechar o programa ou de uma queda de energia\n• Tenta de novo sozinho quando a conexão cai\n• Separa os arquivos por categoria: Compactados, Documentos, Música, Programas e Vídeo\n• Janela de progresso com velocidade, tempo restante e o andamento de cada conexão\n• Tema claro e escuro\n\nRequer Windows 10 ou 11 (64 bits). A instalação não pede senha de administrador.",
+      "plataformas": [
+        "windows"
+      ],
+      "plataforma": "windows",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-downloadmanager.png"
     }
   ]
 }
