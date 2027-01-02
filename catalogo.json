@@ -374,7 +374,8 @@
       "plataformas": [
         "windows"
       ],
-      "plataforma": "windows"
+      "plataforma": "windows",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-paineldeck-2.png"
     }
   ]
 }
