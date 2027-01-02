@@ -363,6 +363,18 @@
       ],
       "plataforma": "windows",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-downloadmanager.png"
+    },
+    {
+      "nome": "BelettiDeck",
+      "pacote": "br.com.belettitech.paineldeck",
+      "tag": "paineldeck-",
+      "categoria": "Utilitários",
+      "resumo": "Transforma um celular velho em painel de atalhos para o PC",
+      "descricao": "Transforme um celular ou tablet Android antigo em um painel inteligente para o seu computador, no estilo Stream Deck.\n\n• Botões de atalho: abra programas, sites e pastas, use teclas de atalho, controle músicas e o volume. Mais de 60 ícones prontos e modelos para Escritório, Gamer, Streamer e Sites.\n• Páginas prontas: clima, previsão da semana, relógio (Digital, Gamer, Retrô, LCD e Neon), monitor de hardware (estilos ROG e Cyber), música tocando agora, visualizador de áudio e widgets.\n• Segundo monitor: use o tablet como uma tela extra do PC, com toque funcionando como mouse.\n• Caixa de som: o som do PC sai pelo celular.\n• Tela USB: compatível com as telinhas de monitoramento Turing/UsbMonitor de 3,5\".\n• Conexão pelo cabo USB ou pelo Wi-Fi, com troca automática de páginas.\n\nComo usar: instale no PC (Windows 10 ou 11), instale o app Deck no celular pela Beletti Apps, ative a Depuração USB e conecte o cabo.\n\nGratuito e sem coleta de dados: tudo fica no seu PC e no seu celular.\nCriado por Yuri Beletti com o Claude (Anthropic).",
+      "plataformas": [
+        "windows"
+      ],
+      "plataforma": "windows"
     }
   ]
 }
