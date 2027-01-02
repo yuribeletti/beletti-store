@@ -389,7 +389,14 @@
         "linux"
       ],
       "plataforma": "windows",
-      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-draw.png"
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-draw.png",
+      "prints": [
+        "prints/draw-1.jpg",
+        "prints/draw-2.jpg",
+        "prints/draw-3.jpg",
+        "prints/draw-4.jpg",
+        "prints/draw-5.jpg"
+      ]
     }
   ]
 }
