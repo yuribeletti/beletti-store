@@ -335,6 +335,21 @@
         "prints/repair-6.jpg",
         "prints/repair-7.jpg"
       ]
+    },
+    {
+      "nome": "Beletti TechSuite Otimiza PC",
+      "pacote": "br.com.belettitech.otimizarpc",
+      "tag": "otimizarpc-",
+      "categoria": "Ferramentas",
+      "resumo": "Limpeza e manutenção do computador, sem propaganda",
+      "descricao": "Deixa o computador mais rápido e organizado, do jeito do Otimizar do celular, com ainda mais ferramentas.\n\n• Limpeza de arquivos temporários, cache e lixo do sistema\n• Desinstalação de programas\n• Ferramentas de manutenção do computador\n\nGratuito, sem anúncios e sem coleta de dados: tudo o que é seu fica no seu computador.",
+      "plataformas": [
+        "windows",
+        "linux",
+        "mac"
+      ],
+      "plataforma": "windows",
+      "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-otimizarpc.png"
     }
   ]
 }
