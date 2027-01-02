@@ -3,7 +3,7 @@
   "mensagem": "",
   "apps": [
     {
-      "nome": "Beletti TechSuite",
+      "nome": "Otimizar",
       "pacote": "br.com.belettitech.suite",
       "tag": "techsuite-",
       "categoria": "Ferramentas",
@@ -55,7 +55,7 @@
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-relogio-v1.5.3.png"
     },
     {
-      "nome": "Beletti CellSuite",
+      "nome": "Coleções",
       "pacote": "br.com.belettitech.cellsuite",
       "tag": "cellsuite-",
       "categoria": "Coleção",
@@ -64,7 +64,7 @@
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-cellsuite-v2.0.png"
     },
     {
-      "nome": "Beletti FilesSuite",
+      "nome": "Arquivos",
       "pacote": "br.com.belettitech.filessuite",
       "tag": "filessuite-",
       "categoria": "Ferramentas",
@@ -77,7 +77,7 @@
       "pacote": "br.com.beletti.homesuite",
       "tag": "homesuite-",
       "categoria": "Personalização",
-      "resumo": "Tela inicial leve, fluida e no estilo do iPhone",
+      "resumo": "Tela inicial simples, rápida e sem propaganda",
       "descricao": "Launcher simples e bonito, inspirado no iPhone: ícones arredondados, pastas, widgets (inclusive em pilha), bolinhas de notificação, atalhos dos apps ao segurar o ícone e ícones normais, escuros ou tingidos. Organize a tela com vários ícones de uma vez, crie pastas automáticas e troque de página com o segundo dedo. Oculte ou tranque apps com a digital. A tela Beletti Hoje traz a previsão do tempo, atalhos, agenda, apps mais usados e notícias. Sem coleta de dados: tudo fica no seu celular.",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-homesuite-v1.15.png"
     },
@@ -91,7 +91,7 @@
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-networksuite-v1.18.png"
     },
     {
-      "nome": "PDF Suite",
+      "nome": "PDF",
       "pacote": "com.beletti.pdfsuite",
       "tag": "pdfsuite-",
       "categoria": "Documentos",
@@ -100,7 +100,7 @@
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-pdfsuite-v1.5.png"
     },
     {
-      "nome": "Scanner",
+      "nome": "Digitalizar",
       "pacote": "br.com.belettitech.scanner",
       "tag": "scanner-",
       "categoria": "Documentos",
@@ -154,7 +154,7 @@
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-premontfrota-1.png"
     },
     {
-      "nome": "CampSuite",
+      "nome": "Camping",
       "pacote": "br.com.belettitech.campsuite",
       "tag": "campsuite-1-",
       "categoria": "Utilitários",
@@ -172,11 +172,11 @@
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-premonteventos-1.png"
     },
     {
-      "nome": "Player de Video",
+      "nome": "Cinema",
       "pacote": "br.com.belettitech.player",
       "tag": "player-1-",
       "categoria": "Vídeo",
-      "resumo": "Player de vídeo",
+      "resumo": "Vídeos com legendas e continuar de onde parou",
       "descricao": "## Player 1.0 — primeira versão\n\nPlayer de vídeo da família Beletti, com visual inspirado no iPhone. Gratuito, sem propaganda e sem rastreamento.\n\n### Destaques\n- **Biblioteca de vídeos** com busca, visão por pastas e ordenação (recentes, nome, tamanho, duração)\n- **Continuar assistindo**: lembra onde cada vídeo parou e oferece \"Do início\"\n- **Legendas**: faixas embutidas (MKV) ou arquivos .srt, .vtt e .ass, com correção automática de acentos\n- **Troca de faixa de áudio** em vídeos com mais de um idioma\n- **Janela flutuante (PiP)** com botões de voltar, pausar e avançar\n- **Velocidade** de 0,5x a 2x\n- **Bloqueio de tela** contra toques acidentais\n- **Gestos**: toque duplo pula 10 s, deslize para brilho, volume e avanço, pinça para preencher a tela\n- Aparece no \"Abrir com\" de outros apps (Galeria, FilesSuite etc.)\n- Compatível com backup e restauração pelo **Beletti Store**\n\n### Formatos\nMP4, MKV, WEBM, 3GP e outros formatos comuns, usando o decodificador do próprio celular.\n\n### Requisitos\nAndroid 11 ou superior.\n\n### Instalação\nBaixe o `Player-1.0.apk` abaixo e instale. Se preferir, instale e atualize pelo Beletti Store.\n\n---\nCriado por Yuri Beletti e Claude (Anthropic).\nReprodução com AndroidX Media3 (ExoPlayer), licença Apache 2.0.",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-player-1-v1.1.png"
     },
@@ -185,16 +185,16 @@
       "pacote": "br.com.belettitech.mensagens",
       "tag": "mensagens-1-",
       "categoria": "Comunicação",
-      "resumo": "Mensagens SMS",
+      "resumo": "SMS simples e organizados",
       "descricao": "# Mensagens 1.1\n\nApp de SMS da família Beletti: simples, bonito e sem propaganda. Recebe, envia e organiza os SMS do celular.\n\n## Novidades da 1.1\n- **Novo ícone** no padrão azul Beletti, com versão dinâmica que segue o tema do celular\n- **Painel de pastas** no topo: Entrada, Não lidas, Arquivo, Spam e Lixeira, cada uma com a quantidade de mensagens\n- **Spam automático:** mensagens suspeitas (empréstimo, prêmios, links estranhos) vão direto para o Spam, sem notificação, com aviso na tela principal\n- **Bloquear remetente:** as próximas mensagens dele vão direto para o Spam\n- **Arraste para os lados:** esquerda apaga (vai para a Lixeira), direita arquiva\n- **Mensagens agrupadas por remetente**, mesmo com o número escrito de jeitos diferentes\n- **Lixeira** com opção de restaurar\n- **Limpeza automática** do spam antigo e da Lixeira (escolha o prazo nos Ajustes)\n- Opção de confirmar antes de apagar ou arquivar\n\n## Recursos\n- Conversas em balões, no estilo do iPhone\n- Copiar códigos de verificação com um toque (na lista, na conversa e na notificação)\n- Responder e marcar como lida direto pela notificação\n- Escolha do chip na hora de enviar (dual SIM)\n- Busca em todas as mensagens\n- Fixar conversas no topo\n- Backup e restauração pelo Beletti Store\n\n## Privacidade\nO app **não usa internet**: não tem a permissão de acesso à rede, então nenhuma mensagem, contato ou dado sai do celular. Tudo o que é do usuário fica com o usuário.\n\n## Instalação\n1. Baixe o arquivo **Mensagens-1.1.apk** abaixo e instale\n2. Abra o app e toque em **\"Definir como padrão\"**. O Android só deixa um app receber e enviar SMS se ele for o app de SMS padrão.\n\nSe você já tem a 1.0, ela é atualizada sem perder nada.\n\n**Aviso do Play Protect:** por ser um app de SMS instalado fora da Play Store, o Android pode mostrar um alerta. Toque em **\"Mais detalhes\" → \"Instalar mesmo assim\"**.\n\n**Requisitos:** Android 11 ou superior\n**Pacote:** `br.com.belettitech.mensagens` · versionCode 2\n\nDesenvolvido por Yuri Beletti e Claude (Anthropic).",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-mensagens-1-v1.3.png"
     },
     {
-      "nome": "AudioSuite",
+      "nome": "Sonorização",
       "pacote": "com.beletti.audiosuite",
       "tag": "audiosuite-1-",
       "categoria": "Ferramentas",
-      "resumo": "Audio sem complicação",
+      "resumo": "Esquemas de ligação de som e caixas",
       "descricao": "🔊 Beletti AudioSuite — monta o esquema de ligação entre receivers, amplificadores, rádios e módulos e as caixas de som: melhor impedância, aproveitamento de potência, alertas e bitola de cabos. Home cinema, som residencial e automotivo. Gratuito, offline e sem coleta de dados.",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-audiosuite-1-v1.5.png"
     },
@@ -229,7 +229,7 @@
       ]
     },
     {
-      "nome": "Beletti-Email",
+      "nome": "E-mail",
       "pacote": "com.beletti.email",
       "tag": "email-",
       "categoria": "Comunicação",
@@ -245,11 +245,11 @@
       ]
     },
     {
-      "nome": "Camera",
+      "nome": "Câmera",
       "pacote": "com.beletti.camera",
       "tag": "camera-",
       "categoria": "Fotografia",
-      "resumo": "Câmera",
+      "resumo": "Foto e vídeo com visual de iPhone",
       "descricao": "Câmera estilo IOS",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-camera.png",
       "oculto": true
@@ -259,7 +259,7 @@
       "pacote": "br.com.belettitech.configuracoes",
       "tag": "ajustes-",
       "categoria": "Ferramentas",
-      "resumo": "Configurações",
+      "resumo": "Central de configurações do celular",
       "descricao": "Substitui o app de configurações original do celular",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-ajustes.png"
     },
@@ -277,7 +277,7 @@
       "pacote": "br.com.belettitech.gravador",
       "tag": "gravador-",
       "categoria": "Utilitários",
-      "resumo": "Grava Tela e Voz",
+      "resumo": "Grave a voz e a tela do celular",
       "descricao": "Gravador de tela e voz para celular",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-gravador-2.png",
       "prints": [
@@ -292,7 +292,7 @@
       "pacote": "br.com.belettitech.mapas",
       "tag": "mapas-",
       "categoria": "Utilitários",
-      "resumo": "Mapas",
+      "resumo": "GPS com rotas, voz e trilhas",
       "descricao": "GPS, Trilhas tudo em um app",
       "icone": "https://raw.githubusercontent.com/yuribeletti/beletti-store/main/icone-mapas.png"
     },
